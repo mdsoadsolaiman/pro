@@ -315,6 +315,9 @@ a:hover { color: var(--ink); }
   padding: 32px 0;
 }
 .contact h2 { font-size: 1.4rem; margin-bottom: 8px; }
+/* Download CV sits first (left on wider screens, on top on phones) */
+.contact-body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.contact-cv:focus-visible { border-color: var(--accent); background: var(--tint); }
 .contact-row { display: flex; flex-direction: column; gap: 8px; }
 .contact-row li { display: flex; align-items: center; gap: 12px; }
 .contact-row a {
@@ -405,6 +408,8 @@ a:hover { color: var(--ink); }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .contact-row { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
+  .contact-body { flex-direction: row; align-items: center; gap: 32px; }
+  .contact-cv { flex-shrink: 0; }
 
   .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .career-col-wide { grid-column: 1 / -1; }
