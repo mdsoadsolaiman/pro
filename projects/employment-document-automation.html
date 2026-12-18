@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Employment Document Automation for Career Embassy · Md Soad Solaiman</title>
+  <meta name="description" content="Capstone project by Md Soad Solaiman: a live system that prepares onboarding documents for Career Embassy's employer clients, built with Power Automate, SharePoint Lists and a web application.">
+  <link rel="canonical" href="https://mdsoadsolaiman.github.io/projects/employment-document-automation.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=3">
+  <meta name="theme-color" content="#FFF9F2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">Md Soad Solaiman</a>
+      <button class="menu-btn pill" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#career">Career</a></li>
+        </ul>
+        <a class="pill pill-primary" href="../assets/Md_Soad_Solaiman_CV.pdf" download>Download CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="detail" aria-labelledby="detail-title">
+      <div class="container detail-container">
+        <p><a class="back-link" href="../index.html#projects">Back to projects</a></p>
+
+        <h1 id="detail-title">Employment Document Automation for Career Embassy</h1>
+        <p class="detail-sub">Master of Data Science capstone | Role: Data &amp; Business Logic Analyst and Scrum Master | Tools: Power Automate, SharePoint Lists, web application, Jira</p>
+
+        <section aria-labelledby="overview">
+          <h2 id="overview">Overview</h2>
+          <p>Career Embassy is an Australian human resources and recruitment agency. It prepares onboarding documents for employer clients in trades such as farming, transport, electrical contracting, plumbing and hairdressing. Our team took over a prototype that failed in daily use and replaced its weakest parts with a web application backed by SharePoint Lists.</p>
+        </section>
+
+        <section aria-labelledby="starting-point">
+          <h2 id="starting-point">Issues we found in the starting point</h2>
+          <p>The first version was a Microsoft Form feeding Power Automate, which filled Word templates. It had these problems:</p>
+          <ul>
+            <li>A Power Automate connection error kept recurring early in the workflow, so staff fell back to preparing documents by hand.</li>
+            <li>It supported only a few employment types and Awards.</li>
+            <li>The questionnaire was long, had inconsistent logic, and needed a Microsoft account.</li>
+          </ul>
+
+          <h3>Defects we recorded</h3>
+          <p>17 in total, in a flow with 484 expressions. Examples:</p>
+          <ul>
+            <li>A placeholder value, "ADD QUESTION", was passed to the pay calculator.</li>
+            <li>A job title was fed in as the classification.</li>
+            <li>An annual salary was treated as an hourly rate.</li>
+            <li>The flow waited ten seconds on a shared workbook.</li>
+            <li>Scripts were kept in a personal OneDrive.</li>
+            <li>A visa clause reached only part-time letters.</li>
+            <li>There was no Fixed Term branch and no error handling.</li>
+            <li>Pastoral public holidays were paid at 250% when the Award requires 200%.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="built">
+          <h2 id="built">What we built</h2>
+          <ul>
+            <li>A web application with a private link for each client, so no Microsoft account is needed. The client can save, resume and review the questionnaire.</li>
+            <li>Award rules held as data in 13 SharePoint Lists. Seven Awards are configured: Pastoral, Clerks (private sector), Road Transport, Electrical, Plumbing, Horticulture and Hairdressing.</li>
+            <li>A pay check that compares what the Award requires over a year with what the offer pays. No letter is issued unless the worker is better off overall.</li>
+            <li>A Power Automate flow that re-checks the pay and emails staff, who review and release the documents.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="documents">
+          <h2 id="documents">What the employment documents include</h2>
+          <p>The Full-time Employment Pack has a cover page and seven documents. The system also produces Part-time and Casual packs, 31 workplace policies with the client's logo, and a position description built from Award classification duties.</p>
+          <ul>
+            <li><strong>Employer Cover Page:</strong> steps, disclaimers, confidentiality and privacy notes for the employer.</li>
+            <li><strong>Letter of Offer:</strong> offers the role and start date.</li>
+            <li><strong>Contract of Employment:</strong> 29 numbered clauses based on the Award and the National Employment Standards.</li>
+            <li><strong>Individual Flexibility Arrangement:</strong> an optional all-inclusive rate, allowed only if the employee is better off overall.</li>
+            <li><strong>Deduction Authority:</strong> a written agreement to repay one amount.</li>
+            <li><strong>Timesheet and Hours Record:</strong> start, finish, breaks and hours each pay period.</li>
+            <li><strong>IFA Pay Reconciliation Statement:</strong> checks pay against the Award at least every 12 months and when the arrangement ends.</li>
+            <li><strong>Notice Ending an IFA:</strong> ends the arrangement by 13 weeks' notice or by agreement.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="contribution">
+          <h2 id="contribution">My contribution</h2>
+          <ul>
+            <li>I built the data pipeline that turned Award clauses into structured data for the automation.</li>
+            <li>I used Power Automate and SharePoint Lists to build and check the data and the flow.</li>
+            <li>I defined the business logic and checked the generated documents against the Award rules.</li>
+            <li>As Scrum Master I ran the sprints in Jira, kept the backlog and led the team through a late and significant increase in scope. This leadership helped the project earn a High Distinction.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="deliverables">
+          <h2 id="deliverables">Deliverables we met</h2>
+          <p>Ten were agreed in the signed scope.</p>
+          <ul>
+            <li><strong>Delivered as scoped:</strong> the Power Automate connection fault fixed with its root cause recorded; the Award configuration mechanism with seven Awards (two were scoped); the guest questionnaire with a private link, save and resume; the completion email to staff with links to the documents; the handover package (SOP and Maintenance Guide, User Manual, Main Client Handover Document, Testing and Validation Report, and Evidence Pack).</li>
+            <li><strong>Delivered by a changed approach:</strong> a corrected questionnaire as a custom web form with data-driven branching; client-branded documents built by the app (Employment Packs, policies and position description); a field mapping of 108 fields, each linked to its source.</li>
+            <li><strong>Data model:</strong> 13 SharePoint Lists.</li>
+            <li><strong>Removed by the client:</strong> the Fixed Term employment type, because the law on it changed recently.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="delivery">
+          <h2 id="delivery">Delivery</h2>
+          <p>The client sent its final document packs on 18 November, the system went live on 19 November and the final review took place on 20 November. The client increased the scope late in the project. We accepted it and delivered it.</p>
+        </section>
+
+        <section aria-labelledby="challenges">
+          <h2 id="challenges">Challenges</h2>
+          <p>Learning a new domain quickly, turning legal clauses into reliable data, and keeping delivery on schedule while the scope grew.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Md Soad Solaiman · Adelaide, Australia</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 16V4M4 10l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
