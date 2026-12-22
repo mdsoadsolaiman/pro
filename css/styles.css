@@ -233,13 +233,17 @@ a:hover { color: var(--ink); }
 .intro { margin-top: 16px; color: var(--ink-soft); max-width: 62ch; }
 .degrees { margin: 16px 0 0; }
 
-/* ---------- Sections ---------- */
-.section { padding: 64px 0; }
-.section-sand { background: var(--sand); }
+/* ---------- Sections ----------
+   Bands alternate cream and sand so each section has a clear edge:
+   Hero (cream) · Projects (sand) · Publications (cream) · Career (sand) · Skills (cream) · Contact (sand). */
+.section { padding: 48px 0; }
+.section-sand,
+#career { background: var(--sand); }
+/* Timeline dots keep a ring that matches whichever band they sit on */
+#career .timeline li::before { box-shadow: 0 0 0 4px var(--sand); }
 .section-intro { color: var(--ink-soft); max-width: 62ch; margin: -8px 0 24px; }
 
 /* ---------- Skills ---------- */
-.section-skills { border-top: 1px solid var(--line); }
 .skills { display: grid; column-gap: 48px; }
 .skills li { padding: 16px 0; border-top: 1px solid var(--line); }
 .skills p { color: var(--ink-soft); font-size: 1rem; }
@@ -278,7 +282,7 @@ a:hover { color: var(--ink); }
 /* ---------- Career ----------
    Phone: one column. 640px: Education and Experience side by side, Leadership full width
    with its entries in two columns. 1024px: three equal columns. */
-.career-container { max-width: 1160px; }
+.career-container { max-width: 1120px; }
 .career-grid { display: grid; gap: 32px; }
 .career-col { min-width: 0; }
 .sub-head {
@@ -461,7 +465,7 @@ a:hover { color: var(--ink); }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 260px; gap: 64px; align-items: center; }
   .hero-photo { order: 0; width: 260px; }
   .btn-row { margin-top: 32px; }
-  .section { padding: 80px 0; }
+  .section { padding: 64px 0; }
   .detail { padding: 48px 0 80px; }
   .site-footer { padding-bottom: 32px; }
 }
