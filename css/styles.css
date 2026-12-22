@@ -308,6 +308,13 @@ a:hover { color: var(--ink); }
 .meta { font-size: 0.9rem; color: var(--ink-soft); font-weight: 500; margin: 4px 0; }
 .timeline p:not(.meta) { max-width: 65ch; font-size: 1rem; }
 
+/* Publications: reuse the timeline; titles match the Career entry headings */
+.publications h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.publications li { padding-bottom: 32px; }
+.publications li:last-child { padding-bottom: 0; }
+.publications .pub-award { font-weight: 600; color: var(--accent-dark); }
+.publications li > p:last-child { margin-top: 12px; }
+
 /* ---------- Contact ---------- */
 .contact {
   background: var(--sand);
